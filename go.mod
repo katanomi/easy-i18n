@@ -1,12 +1,12 @@
 module github.com/mylukin/easy-i18n
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v1.3.2
 	github.com/Xuanwo/go-locale v1.1.0
 	github.com/urfave/cli/v2 v2.27.1
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
